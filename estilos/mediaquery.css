@@ -16,10 +16,13 @@
 }
 
 section#login > div#imagem {
-    flex: 0 0 30%;
-    background: url(../imagens/pexels-scottwebb-139198.jpg) no-repeat;
+    float: left;
+    width: 30%;
+    height: 300px;
+    background-color: red;
+    background-image: url(../imagens/pexels-scottwebb-139198.jpg);
     background-size: cover;
-    background-position: center center;
+    background-position: center;
 }
 
 section#login > div#formulario {
