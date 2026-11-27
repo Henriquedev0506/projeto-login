@@ -9,23 +9,23 @@
     }
 
    section#login {
+    display: flex;
     width: 80vw;
     min-height: 300px;
     height: auto;
-    }
+}
 
-    section#login > div#imagem {
-        float: left;
-        width: 30%;
-        height: 100%;
-        background: url(../imagens/pexels-scottwebb-139198.jpg);
-        background-size: cover;
-    }
+section#login > div#imagem {
+    flex: 0 0 30%;
+    background: url(../imagens/pexels-scottwebb-139198.jpg) no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
 
-    section#login >div#formulario {
-        float: right;
-        width: 70%;
-    }
+section#login > div#formulario {
+    flex: 1;
+    min-width: 0;
+}
 }
 
 @media screen and (min-width:992px) {
