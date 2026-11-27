@@ -8,10 +8,10 @@
         background-image: linear-gradient(to top, #49a09d, #5f2c82);
     }
 
-    section#login {
-        width: 80vw;
-        height: 280px;
-      
+   section#login {
+    width: 80vw;
+    min-height: 280px;
+    height: auto;
     }
 
     section#login > div#imagem {
